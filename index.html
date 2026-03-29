@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thenish Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Code..Create..Innovate</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h2 id="typing"></h2>
+  <p>Frontend Developer | HTML | CSS | JavaScript</p>
+  <button onclick="scrollToProjects()">🚀 View Projects</button>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p><p>
+I am a passionate Frontend Developer with strong fundamentals in HTML, CSS, and JavaScript. 
+I enjoy building responsive and user-friendly web applications that solve real-world problems. 
+I have hands-on experience in developing projects like a Weather App using APIs, a To-Do List with local storage, and interactive UI components. 
+I am constantly improving my problem-solving skills and exploring new technologies to grow as a developer.
+</p></p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>🧮 Smart Calculator</h3>
+    <p>Keyboard-supported calculator with error handling.</p>
+    <div class="btns">
+      <button onclick="openLink('#')">GitHub</button>
+      <button onclick="openLink('#')">Live</button>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>✅ To-Do List</h3>
+    <p>Tasks stored using localStorage.</p>
+    <div class="btns">
+      <button onclick="openLink('#')">GitHub</button>
+      <button onclick="openLink('#')">Live</button>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>🌦 Weather App</h3>
+    <p>Fetches real-time weather data.</p>
+    <div class="btns">
+      <button onclick="openLink('#')">GitHub</button>
+      <button onclick="openLink('#')">Live</button>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>🎨 Color Generator</h3>
+    <p>Generates random color palettes.</p>
+    <div class="btns">
+      <button onclick="openLink('#')">GitHub</button>
+      <button onclick="openLink('#')">Live</button>
+    </div>
+  </div>
+
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <input type="text" placeholder="Your Name">
+  <input type="email" placeholder="Your Email">
+  <textarea placeholder="Message"></textarea>
+  <button onclick="sendMessage()">Send</button>
+</section>
+
+<footer>
+  <p>© 2026 Thensih</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
